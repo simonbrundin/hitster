@@ -9,7 +9,7 @@ spec:
         - name: hitster-app
           # Updated by .github/workflows/commit.nuxt.yaml.
           image: >-
-            ghcr.io/simonbrundin/hitster@sha256:facbf6f93d723bf9fb3a6cbf6412f0cc45551973cb6cd868395a4cdbb22830bf
+            ghcr.io/simonbrundin/hitster@sha256:72c2e5d7bc6bffd2c0a785e4d44f6b56b1f1a211743b72467d60001af0b87a69
           env:
             - name: NODE_ENV
               value: "production"
